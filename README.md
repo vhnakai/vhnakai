@@ -13,14 +13,6 @@ You can find me on  <a href="https://twitter.com/vhnakai">Twitter</a>
 
  <img  src="https://media1.tenor.com/images/d737faef15d4e979a385cdb1e540c8ef/tenor.gif?itemid=13247664" width="150px"/>
 
-## &#x1f4c8; GitHub Stats 🔭
-
-
-<a href="https://github.com/vhnakai/vhnakai">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vhnakai&hide=java,html,php,css&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" />
-</a>
-
-
 
 <!--
 **vhnakai/vhnakai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
